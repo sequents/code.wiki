@@ -9,5 +9,5 @@
 
 * Попробуйте спортировать определения термов (`Lambda.Untyped.TermNam`) и пошагового интерпретатора (`Lambda.Untyped.SmallstepNam`) на ваш любимый язык.
 * В качестве спойлера посмотрите самостоятельно остальные файлы в `Lambda.Untyped`:
-** `Lambda.Untyped.{TermDB, SmallstepDB}` - безымянное представление ДеБрёйна 
-** `Lambda.Untyped.{KAM, CEK}` - абстрактные машины
+  * `Lambda.Untyped.{TermDB, SmallstepDB}` - безымянное представление ДеБрёйна 
+  * `Lambda.Untyped.{KAM, CEK}` - абстрактные машины
