@@ -1,5 +1,6 @@
 # Untyped named lambda calculus
 
+* https://en.wikipedia.org/wiki/Proof_theory
 * https://github.com/mietek/cook
 * Benjamin C. Pierce, "Types and Programming Languages"
 * W. Kluge, "Abstract Computing Machines"
@@ -7,7 +8,6 @@
 
 ## Misc links
 
-* https://en.wikipedia.org/wiki/Proof_theory
 * http://www.madore.org/~david/programs/unlambda/ язык на SKI-комбинаторах (соответствует системе Гильберта) 
 
 ## Homework
