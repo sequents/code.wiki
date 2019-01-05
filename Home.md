@@ -1,1 +1,1 @@
-Welcome to the code wiki!
+* 2019.01.05 - [[Session 1]]
