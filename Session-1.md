@@ -7,7 +7,7 @@
 
 ## Misc links
 
-* https://ru.wikipedia.org/wiki/Теория_доказательств
+* https://en.wikipedia.org/wiki/Proof_theory
 * http://www.madore.org/~david/programs/unlambda/ язык на SKI-комбинаторах (соответствует системе Гильберта) 
 
 ## Homework
