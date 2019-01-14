@@ -1,4 +1,4 @@
-# DeBruijn indices, strong reduction & scoped LC
+# DeBruijn indices, strong reduction, abstract machines & scoped LC
 
 * https://en.wikipedia.org/wiki/De_Bruijn_index
 * https://en.wikipedia.org/wiki/SECD_machine
