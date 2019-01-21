@@ -13,5 +13,5 @@
 
 ## Homework
 
-* Напишите call-by-value и сильную (CBN или CBV) small-step редукции для STLC
+* Напишите call-by-value и сильную (CBN или CBV) small-step редукции для `Lambda.STLC`
 * Посмотрите на реализацию SECD-машины в `Lambda.STLC.SECD`. Можно ли переписать её проще в стиле KAM/CEK?
