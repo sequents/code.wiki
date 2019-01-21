@@ -2,6 +2,8 @@
 
 * [DeBruijn](https://plfa.github.io/DeBruijn/) chapter of PLFA (& surrounding chapters)
 * [STLC](https://softwarefoundations.cis.upenn.edu/plf-current/Stlc.html) chapter of SF (& surrounding chapters)
+* [Swierstra, "From Mathematics to Abstract Machine: A formal derivation of an executable Krivine machine"](https://arxiv.org/abs/1202.2924)
+  * [Idris port](https://github.com/clayrat/sequent-calc/tree/master/src/KAM/Alg)
 * SECD machine:
   * Landin, "The mechanical evaluation of expressions"
   * [Danvy, "A Rational Deconstruction of Landin's SECD Machine"](http://www.brics.dk/RS/03/33/)
