@@ -8,10 +8,10 @@
   * Landin, "The mechanical evaluation of expressions"
   * [Danvy, "A Rational Deconstruction of Landin's SECD Machine"](http://www.brics.dk/RS/03/33/)
 * Machines for strong reduction:
-  * [Gregoire, Leroy, "A Compiled Implementation of Strong Reduction"](https://xavierleroy.org/publi/strong-reduction.pdf)
   * Cregut, "Strongly Reducing Variants of the Krivine Abstract Machine"
   * Kluge, "Abstract Computing Machines" (sec 6.4)
   * https://github.com/clayrat/sequent-calc/tree/master/src/Lambda/Untyped/Strong
+  * [Gregoire, Leroy, "A Compiled Implementation of Strong Reduction"](https://xavierleroy.org/publi/strong-reduction.pdf)
 
 ## Homework
 
