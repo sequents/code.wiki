@@ -12,3 +12,9 @@
 | Имя             |   Линк на домашку |
 |---------------- | ------------------|
 | Алексей Троицкий | https://github.com/road21/sequents-hw/tree/master/session2/src/Lambda/Untyped/Scoped |
+
+## Session3
+
+| Имя             |   Линк на домашку |
+|---------------- | ------------------|
+| Алексей Троицкий | https://github.com/road21/sequents-hw/blob/master/session3/src/Lambda/STLC/Smallstep.idr |
