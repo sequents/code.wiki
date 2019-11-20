@@ -4,3 +4,4 @@
 * 2019.02.06 - [[Session 4]]: STLC parser & bidirectional typechecker, PCF terms, smallstep & machines
 * 2019.02.18 - [[Session 5]]: PCF untyped & typed bytecode, simple compiler and virtual machine
 * 2019.06.05 - [[Session 6]]: PCF compiler & virtual machine, basics of lambda-mu calculus
+* 2019.11.20 - [[Session 7]]: Lambda-mu calculus: Parigot, Saurin and Ariola's variations
