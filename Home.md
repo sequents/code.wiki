@@ -6,4 +6,4 @@
 * 2019.06.05 - [[Session 6]]: PCF compiler & virtual machine, basics of lambda-mu calculus
 * 2019.09.28 - Session M: Modal types for fun & profit (Scala Russia 2019)
 * 2019.11.20 - [[Session 7]]: Lambda-mu calculus: Parigot, Saurin and Ariola's variations
-* 2020.04.11 - [[Session 8]]: LJ, LJT & LJPCF calculi
+* 2020.04.11 - [[Session 8]]: LJ, LJT & LJTPCF calculi
