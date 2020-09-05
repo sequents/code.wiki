@@ -1,4 +1,4 @@
-# LJ, LJT & LJPCF calculi
+# LJ, LJT & LJTPCF calculi
 
 * [Herbelin, "A lambda-calculus structure isomorphic to Gentzen-style sequent calculus structure"](https://core.ac.uk/download/pdf/47112580.pdf)
 * [Herbelin, "Séquents qu’on calcule"](https://tel.archives-ouvertes.fr/tel-00382528/document)
