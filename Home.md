@@ -8,3 +8,4 @@
 * 2019.11.20 - [[Session 7]]: Lambda-mu calculus: Parigot, Saurin and Ariola's variations
 * 2020.04.11 - [[Session 8]]: LJ, LJT & LJTPCF calculi
 * 2020.09.05 - [[Session 9]]: Three bidirectional tricks: semiannotated lambdas, detalized errors and LJT checker derivation
+* 2021.01.04 - [[Session 10]]: Big-step reduction, LJQ and 2 variants of LJQPCF
